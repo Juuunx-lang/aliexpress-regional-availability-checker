@@ -1,0 +1,6 @@
+DrissionPage>=4.0.0
+openpyxl>=3.1.2
+requests>=2.28.0
+python-dotenv>=1.0.0
+PyQt5>=5.15.0
+cryptography>=42.0.0
